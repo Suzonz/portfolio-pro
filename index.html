@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suzon Robin · Développeuse web & mobile</title>
+<meta name="description" content="Développeuse full-stack JavaScript (React, React Native, Node.js). J'ai conçu et mis en ligne Proximity, une application mobile publiée sur l'App Store et Google Play.">
+<meta property="og:title" content="Suzon Robin · Développeuse web & mobile">
+<meta property="og:description" content="Développeuse full-stack JavaScript. Proximity : application mobile en ligne, plus de 2 000 téléchargements.">
+<meta property="og:image" content="https://suzonz.github.io/portfolio-pro/img/apercu.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top"><span class="logo-mark">SR</span>Suzon Robin</a>
+    <nav class="nav-links">
+      <a href="#proximity" data-i18n="nav.proximity">Proximity</a>
+      <a href="#projets" data-i18n="nav.projects">Projets</a>
+      <a href="#competences" data-i18n="nav.skills">Compétences</a>
+      <a href="#parcours" data-i18n="nav.path">Parcours</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang" type="button" aria-label="Switch to English"><span data-lang="fr">FR</span><span data-lang="en">EN</span></button>
+      <a class="btn btn-small" href="docs/CV-Suzon-Robin.pdf" download data-i18n="nav.cv">Mon CV</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text reveal">
+      <p class="pill"><span class="dot"></span><span data-i18n="hero.available">Disponible dès janvier 2027</span></p>
+      <h1>Suzon Robin</h1>
+      <p class="hero-role" data-i18n="hero.role">Développeuse web &amp; mobile</p>
+      <p class="hero-pitch" data-i18n="hero.pitch">Développeuse full-stack JavaScript, titulaire des titres DWWM et CDA. Pendant mon alternance, j'ai conçu, développé et mis en ligne <strong>Proximity</strong>, une application mobile publiée sur l'App Store et Google Play.</p>
+      <div class="hero-buttons">
+        <a class="btn" href="docs/CV-Suzon-Robin.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>
+          <span data-i18n="hero.cv">Télécharger mon CV</span></a>
+        <a class="btn btn-outline" href="#contact" data-i18n="hero.contact">Me contacter</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/Suzonz" aria-label="GitHub"><svg viewBox="0 0 24 24"><path class="fill" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg></a>
+        <a href="https://www.linkedin.com/in/suzon-robin-87b37a149/" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path class="fill" d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5S12.7 13 12.7 14.3V19h-3V9.5h2.8v1.3c.4-.7 1.4-1.5 2.8-1.5 3 0 3.6 2 3.6 4.5V19z"/></svg></a>
+        <a href="mailto:suzonz.dev@gmail.com" aria-label="E-mail"><svg viewBox="0 0 24 24"><path class="fill" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+        <span class="where"><svg viewBox="0 0 24 24"><path class="fill" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span data-i18n="hero.where">Brignoles (Var) · Permis B</span></span>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="photo-ring"><img src="img/photo.jpg" alt="Suzon Robin" width="320" height="320"></div>
+      <div class="float-card float-a">
+        <img src="img/proximity/icon.png" alt="" width="40" height="40">
+        <div><strong>2 000+</strong><span data-i18n="hero.downloads">téléchargements</span></div>
+      </div>
+      <div class="float-card float-b">
+        <span class="badge-icon">✓</span>
+        <div><strong data-i18n="hero.titles">Bac +3/4</strong><span data-i18n="hero.titlesSub">titre RNCP niveau 6</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><strong>2 000+</strong><span data-i18n="stats.downloads">téléchargements de Proximity</span></div>
+    <div class="stat reveal"><strong data-i18n="stats.storesN">2 stores</strong><span data-i18n="stats.stores">App Store et Google Play</span></div>
+    <div class="stat reveal"><strong data-i18n="stats.yearN">1 an</strong><span data-i18n="stats.year">d'alternance en autonomie</span></div>
+    <div class="stat reveal"><strong data-i18n="stats.titlesN">2 titres</strong><span data-i18n="stats.titles">RNCP : DWWM et CDA</span></div>
+  </div>
+</section>
+
+<section class="proximity" id="proximity">
+  <div class="wrap proximity-inner">
+    <div class="proximity-text reveal">
+      <p class="eyebrow light" data-i18n="prox.eyebrow">Projet phare · Alternance 2026</p>
+      <h2>Proximity</h2>
+      <p class="lead" data-i18n="prox.lead">Une application mobile qui relie les habitants aux commerces de leur quartier : carte, catalogue, click &amp; collect et réservations, avec des espaces client, commerçant et admin.</p>
+      <p data-i18n="prox.team">En équipe de deux développeurs juniors, sans développeur senior, j'ai participé à toutes les étapes :</p>
+      <ul class="checks">
+        <li data-i18n="prox.p1"><strong>Conception</strong> : besoins définis avec le client, choix de la stack et de l'architecture, base de données de 24 tables</li>
+        <li data-i18n="prox.p2"><strong>Développement</strong> : application React Native (Expo), API Node.js (Express) avec Prisma et PostgreSQL ; paiements Stripe, notifications push, connexion Google et Apple</li>
+        <li data-i18n="prox.p3"><strong>Qualité</strong> : tests en TDD avec Jest, branches et revue de code</li>
+        <li data-i18n="prox.p4"><strong>Mise en production</strong> : migrations, déploiement de l'API, builds EAS et mises à jour sur les stores</li>
+      </ul>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/fr/app/id6769840136"><svg viewBox="0 0 24 24"><path class="fill" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7a4.5 4.5 0 0 0-3.5-1.9c-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8A4.7 4.7 0 0 0 4.2 9.5c-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4a10 10 0 0 0 1.3-2.7 4.2 4.2 0 0 1-2.5-3.9zM14 5.4A4.3 4.3 0 0 0 15 2.3a4.4 4.4 0 0 0-2.9 1.5 4.1 4.1 0 0 0-1 3 3.6 3.6 0 0 0 2.9-1.4z"/></svg>App Store</a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=fr.proximityapp"><svg viewBox="0 0 24 24"><path class="fill" d="M4 2.5v19c0 .4.4.7.8.5l10.4-10-10.4-10c-.4-.2-.8.1-.8.5zm12.6 7.1-2.4 2.4 2.4 2.4 3-1.7c.8-.5.8-1 0-1.4l-3-1.7zm-1-1L6 3l8.4 6.8 1.2-1.2zM6 21l9.6-5.6-1.2-1.2L6 21z"/></svg>Google Play</a>
+      </div>
+    </div>
+    <div class="phones reveal">
+      <figure class="phone p1"><img src="img/proximity/connexion.jpg" alt="Écran de connexion de Proximity" loading="lazy"></figure>
+      <figure class="phone p2"><img src="img/proximity/accueil.jpg" alt="Accueil de Proximity" loading="lazy"></figure>
+      <figure class="phone p3"><img src="img/proximity/carte.jpg" alt="Carte des commerces dans Proximity" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projets">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="proj.eyebrow">Projets personnels</p>
+    <h2 class="title" data-i18n="proj.title">Ce que je construis sur mon temps libre</h2>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-img"><img src="img/projets/la-hotte.png" alt="Liste de Noël dans La Hotte" loading="lazy"></div>
+        <div class="card-body">
+          <h3>La Hotte</h3>
+          <p data-i18n="proj.hotte">Des listes de Noël partagées où personne ne voit ce qu'on lui offre. Confidentialité assurée par la Row Level Security de PostgreSQL, Secret Santa tiré au sort côté serveur.</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Supabase</li><li>Playwright</li></ul>
+          <div class="card-links"><a href="https://la-hotte-alpha.vercel.app" data-i18n="proj.see">Voir le site</a><a href="https://github.com/Suzonz/la-hotte">GitHub</a></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img"><img src="img/projets/chrono-exe.png" alt="Tableau de bord de Chrono.exe" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Chrono.exe</h3>
+          <p data-i18n="proj.chrono">Suivi du temps d'écran : une extension Chrome envoie l'activité en temps réel à l'application, qui l'analyse par catégorie et par site. 86 % de couverture de tests.</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>Zod</li><li>Jest</li></ul>
+          <div class="card-links"><a href="https://github.com/Suzonz/chrono-exe">GitHub</a></div>
+        </div>
+      </article>
+      <article class="card reveal">
+        <div class="card-img"><img src="img/projets/cat-invader.png" alt="Partie de Cat Invader" loading="lazy"></div>
+        <div class="card-body">
+          <h3>Cat Invader</h3>
+          <p data-i18n="proj.cat">Un jeu d'arcade en pixel art : 10 vagues, 2 boss, sprites et sons 8-bit générés dans le code avec la Web Audio API.</p>
+          <ul class="tags"><li>JavaScript</li><li>Canvas</li><li>Web Audio</li></ul>
+          <div class="card-links"><a href="https://suzonz.github.io/cat-invader/" data-i18n="proj.play">Jouer</a><a href="https://github.com/Suzonz/cat-invader">GitHub</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section tinted" id="competences">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="skills.eyebrow">Compétences</p>
+    <h2 class="title" data-i18n="skills.title">Du maquettage à la mise en production</h2>
+    <div class="skills" id="skills"></div>
+    <div class="qualities">
+      <div class="quality reveal"><span class="q-icon">◎</span><h3 data-i18n="q.autoT">Autonome</h3><p data-i18n="q.auto">Un an d'alternance sans développeur senior : j'ai appris à chercher, décider et livrer.</p></div>
+      <div class="quality reveal"><span class="q-icon">◈</span><h3 data-i18n="q.teamT">Habituée à encadrer</h3><p data-i18n="q.team">Six ans à la réception, dont plusieurs comme cheffe de réception : équipe, plannings et imprévus.</p></div>
+      <div class="quality reveal"><span class="q-icon">✦</span><h3 data-i18n="q.learnT">J'apprends vite</h3><p data-i18n="q.learn">React Native et Expo appris seule pour sortir Proximity sur les stores.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="parcours">
+  <div class="wrap narrow">
+    <p class="eyebrow" data-i18n="path.eyebrow">Parcours</p>
+    <h2 class="title" data-i18n="path.title">De l'accueil client au code</h2>
+    <ol class="timeline">
+      <li class="reveal"><span class="when" data-i18n="path.d1">2026 – 2027</span><h3 data-i18n="path.t1">Développeuse en alternance, Proximity</h3><p data-i18n="path.p1">Conception, développement et mise en ligne de l'application, en télétravail.</p></li>
+      <li class="reveal"><span class="when">2026</span><h3 data-i18n="path.t2">Titre Concepteur Développeur d'Applications (CDA)</h3><p data-i18n="path.p2">RNCP niveau 6 (bac +3/4) · École Ri7, Aubagne</p></li>
+      <li class="reveal"><span class="when">2025</span><h3 data-i18n="path.t3">Titre Développeur Web et Web Mobile (DWWM)</h3><p data-i18n="path.p3">RNCP niveau 5 (bac +2) · École Ri7, Aubagne</p></li>
+      <li class="reveal"><span class="when">2018 – 2024</span><h3 data-i18n="path.t4">Réceptionniste, puis cheffe de réception</h3><p data-i18n="path.p4">Encadrement de l'équipe, plannings, accueil d'une clientèle française et internationale.</p></li>
+      <li class="reveal"><span class="when" data-i18n="path.d5">Un an</span><h3 data-i18n="path.t5">Fille au pair aux États-Unis</h3><p data-i18n="path.p5">D'où mon anglais courant.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="wrap contact-inner">
+    <div class="contact-text reveal">
+      <p class="eyebrow light" data-i18n="contact.eyebrow">Contact</p>
+      <h2 data-i18n="contact.title">Travaillons ensemble</h2>
+      <p data-i18n="contact.lead">Je cherche un poste de développeuse web ou mobile à partir de janvier 2027. Écrivez-moi, je réponds rapidement.</p>
+      <ul class="contact-links">
+        <li><a href="mailto:suzonz.dev@gmail.com">suzonz.dev@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/suzon-robin-87b37a149/">LinkedIn</a></li>
+        <li><a href="https://github.com/Suzonz">github.com/Suzonz</a></li>
+      </ul>
+    </div>
+    <form class="form reveal" id="contact-form" novalidate>
+      <label><span data-i18n="form.name">Nom</span><input name="name" required autocomplete="name"></label>
+      <label><span data-i18n="form.email">E-mail</span><input name="email" type="email" required autocomplete="email"></label>
+      <label><span data-i18n="form.message">Message</span><textarea name="message" rows="5" required></textarea></label>
+      <button class="btn" type="submit" data-i18n="form.send">Envoyer</button>
+      <p class="form-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 Suzon Robin</p>
+    <a class="retro" href="https://suzonz.github.io/Portfolio/"><span class="retro-icon">▣</span><span data-i18n="footer.retro">Envie d'une version plus fun ? Mon portfolio façon Windows 98</span> →</a>
+  </div>
+</footer>
+
+<script src="i18n.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
