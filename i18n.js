@@ -39,6 +39,7 @@ window.EN = {
   'proj.hotte': 'Shared Christmas wish lists where nobody sees what they are getting. Privacy enforced by PostgreSQL Row Level Security, Secret Santa drawn on the server.',
   'proj.chrono': 'Screen-time tracker: a Chrome extension sends activity to the app in real time, which breaks it down by category and website. 86% test coverage.',
   'proj.cat': 'A pixel-art arcade game: 10 waves, 2 bosses, 8-bit sprites and sounds generated in code with the Web Audio API.',
+  'proj.retro': 'My Windows 98-style portfolio: a real pixel-art desktop in the browser, with windows, a Start menu, a recycle bin and games.',
   'proj.see': 'Visit the site',
   'proj.play': 'Play',
 

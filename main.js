@@ -23,12 +23,14 @@
   const nodes = [...document.querySelectorAll('[data-i18n]')];
   const fr = new Map(nodes.map(n => [n, n.innerHTML]));
   const t = key => (document.documentElement.lang === 'en' ? EN[key] : FR_EXTRA[key]) || key;
+  const CV = { fr: 'docs/CV-Suzon-Robin.pdf', en: 'docs/CV-Suzon-Robin-EN.pdf' };
   const titles = { fr: document.title, en: 'Suzon Robin · Web & mobile developer' };
 
   function setLang(lang) {
     document.documentElement.lang = lang;
     nodes.forEach(n => { n.innerHTML = lang === 'en' && EN[n.dataset.i18n] ? EN[n.dataset.i18n] : fr.get(n); });
     document.title = titles[lang];
+    document.querySelectorAll('a[download]').forEach(link => { link.href = CV[lang]; });
     document.querySelector('.lang').setAttribute('aria-label', lang === 'en' ? 'Passer en français' : 'Switch to English');
     try { localStorage.setItem('lang', lang); } catch (e) { /* navigation privée */ }
   }
@@ -38,6 +40,12 @@
   if (start === 'en') setLang('en');
   document.querySelector('.lang').addEventListener('click', () =>
     setLang(document.documentElement.lang === 'en' ? 'fr' : 'en'));
+
+  // ---------- Affiché dans le navigateur du portfolio Windows 98 ----------
+  // GitHub, LinkedIn et les stores refusent de s'ouvrir dans un cadre : on passe par un nouvel onglet
+  if (window.self !== window.top) {
+    document.querySelectorAll('a[href^="http"]').forEach(link => { link.target = '_blank'; link.rel = 'noopener'; });
+  }
 
   // ---------- Barre du haut et apparitions ----------
   const nav = document.querySelector('.nav');

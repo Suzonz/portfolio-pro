@@ -110,7 +110,7 @@ html[lang="fr"] .lang [data-lang="fr"], html[lang="en"] .lang [data-lang="en"] {
 .phone.p3 { left: 58%; top: 60px; transform: rotate(7deg); }
 
 /* ---------- Projets ---------- */
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
 .card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: transform .25s, box-shadow .25s; }
 .card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
 .card-img { aspect-ratio: 16 / 10; background: var(--sage); overflow: hidden; }
